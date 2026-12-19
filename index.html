@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="ru">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ровно — ремонт квартир и домов под ключ</title>
+<link rel="stylesheet" href="style.css">
+<script defer src="app.js"></script>
+<header id="top">
+<a class="logo" href="#top"><svg viewBox="0 0 56 40" aria-hidden="true"><path d="M2 23 32 4l22 13M2 33 32 14l22 13M14 36l18-12 21 12H32"/></svg>Ровно</a>
+<nav id="links"><a href="#work">Работы</a><a href="#services">Услуги</a><a href="#steps">Этапы</a></nav>
+<a class="request" href="#estimate">Запросить смету <span>↗</span></a>
+<button id="menu" aria-label="Меню" aria-controls="links" aria-expanded="false"></button>
+</header>
+<main>
+<section class="hero">
+<div><h1>Ремонт квартир<br>и домов<br><em>под ключ</em></h1>
+<p>От черновых работ до чистовой отделки</p>
+<a class="cta" href="#estimate">Запросить смету <span>↗</span></a></div>
+<div class="gallery">
+<img id="slide" src="living.webp" alt="Гостиная с льняным диваном и дубовым паркетом">
+<div class="counter" aria-live="polite"><b id="count">01</b> — 03</div>
+<div class="controls"><button id="prev" aria-label="Предыдущий интерьер">←</button><button id="next" aria-label="Следующий интерьер">→</button></div>
+</div></section>
+<section id="work">
+<div class="heading"><h2>Работы</h2><small>Объекты и сроки приведены для примера</small></div>
+<div class="grid">
+<article>
+<div class="compare">
+<img src="after.webp" alt="Кухня после отделки">
+<img class="raw" src="before.webp" alt="Кухня до ремонта">
+<div class="divider"><i>‹ ›</i></div>
+<input type="range" min="0" max="100" value="50" aria-label="Сравнить кухню до и после ремонта">
+<button data-value="100">До</button><button data-value="0">После</button>
+</div>
+<h3>Квартира · 64 м²</h3><p>Стяжка пола, разводка электрики, укладка паркета и монтаж кухни.</p><small>Срок — 12 недель</small>
+</article>
+<article><img src="house.webp" alt="Гостиная с камином и окнами в сад"><h3>Загородный дом · 148 м²</h3><p>Монтаж тёплого пола, отделка потолка деревом и облицовка камина.</p><small>Срок — 20 недель</small></article>
+<article><img src="bed.webp" alt="Спальня с оливковой стеной и деревянным изголовьем"><h3>Студия · 38 м²</h3><p>Выравнивание и покраска стен, укладка пола и установка светильников.</p><small>Срок — 6 недель</small></article>
+</div></section>
+<section id="services"><h2>Что входит в ремонт</h2>
+<div class="grid">
+<article><svg viewBox="0 0 48 48"><path d="m3 14 21-10 21 10-21 10zM13 19 3 24l21 10 21-10-10-5M13 29 3 34l21 10 21-10-10-5"/></svg><h3>Черновые работы</h3><p>Снимаем старую отделку, возводим перегородки, штукатурим стены и делаем стяжку.</p></article>
+<article><svg viewBox="0 0 48 48"><path d="M13 4v9m10-9v9M7 13h22v6a11 11 0 0 1-22 0zM18 30v5a9 9 0 0 0 18 0v-3m0-16q-14 16 0 16 14 0 0-16z"/></svg><h3>Электрика и сантехника</h3><p>Прокладываем кабели и трубы, собираем щит, устанавливаем розетки и подключаем сантехнику.</p></article>
+<article><svg viewBox="0 0 48 48"><rect x="3" y="5" width="35" height="13" rx="3"/><path d="M38 11h6v12l-20 4v5"/><rect x="21" y="32" width="6" height="13" rx="2"/></svg><h3>Чистовая отделка</h3><p>Красим стены, кладём плитку и напольные покрытия, монтируем двери и плинтусы.</p></article>
+</div></section>
+<section id="steps"><h2>Как начинается ремонт</h2>
+<ol class="grid">
+<li><h3>Обсуждение</h3><p>Уточняем задачу, бюджет и пожелания по срокам.</p></li>
+<li><h3>Замер</h3><p>Измеряем помещения и проверяем состояние коммуникаций.</p></li>
+<li><h3>Смета</h3><p>Считаем объём и стоимость работ и материалов по комнатам.</p></li>
+<li><h3>Договор</h3><p>Фиксируем стоимость, даты этапов и порядок оплаты.</p></li>
+</ol></section>
+<section id="estimate"><div><h2>Запросить смету</h2><p>Демо без отправки данных</p></div>
+<form>
+<label>Тип объекта<select name="kind"><option>Квартира</option><option>Дом</option><option>Студия</option></select></label>
+<label>Площадь, м²<input type="number" name="area" inputmode="decimal" min="0.1" max="99999" step="0.1" required placeholder="Например, 64"></label>
+<label>Вид ремонта<select name="repair"><option>Под ключ</option><option>Капитальный</option><option>Косметический</option></select></label>
+<button class="cta">Запросить смету <span>↗</span></button>
+<output hidden aria-live="polite"></output>
+</form></section>
+</main>
+<footer>Демо-концепт студии FUJIA<a href="#top">Наверх ↑</a></footer>
+</html>
